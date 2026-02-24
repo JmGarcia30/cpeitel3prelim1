@@ -3,7 +3,7 @@ import "./App.css";
 export default function App() {
   return (
     <div className="page">
-      <h1 className="name">Jose Miguel Garcia</h1>
+      <h1 className="name">Carl Anton David</h1>
 
       <div className="outer">
         {/* LEFT BLOCK */}

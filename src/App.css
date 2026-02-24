@@ -22,7 +22,6 @@ body {
   font-family: Georgia, "Times New Roman", Times, serif;
 }
 
-/* OUTER FRAME */
 .outer {
   width: min(980px, 100%);
   aspect-ratio: 3.2 / 1;
@@ -35,11 +34,6 @@ body {
   grid-template-columns: 1.05fr 1fr; 
 }
 
-/* LEFT SIDE:
-   row1: (1,2)
-   row2: 5
-   row3: 6
-*/
 .left {
   display: grid;
   gap: var(--line);
@@ -64,7 +58,6 @@ body {
   grid-template-columns: 1fr 1fr; 
 }
 
-/* CELL LOOK */
 .cell {
   background: var(--fill);
   display: grid;
