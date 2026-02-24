@@ -43,7 +43,7 @@ body {
 .left {
   display: grid;
   gap: var(--line);
-  grid-template-rows: 1.05fr 0.8fr 0.8fr;
+  grid-template-rows: 1.50fr 0.8fr 0.8fr;
 }
 
 .topLeft {
